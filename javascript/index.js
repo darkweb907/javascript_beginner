@@ -69,3 +69,13 @@
  city = 'Gotham City'
  console.log(city)
 
+ //working  on  alert or prompt input
+//what is alert in javascript?
+//alert is a method in javascript that is used to display a message to the user in a dialog box. It is commonly used for debugging purposes or to provide information to the user.
+
+alert('Hello, everyone welcome to website!') // this will display a dialog box with the message "Hello, World!"
+
+//what is prompt in javascript?
+//prompt is a method in javascript that is used to display a dialog box that prompts the user for input. It allows you to collect information from the user and store it in a variable.
+const userName = prompt("what is your name? ") // this will display a dialog box asking the user to enter their name and store the input in the variable userName
+console.log("my name is " + userName)
